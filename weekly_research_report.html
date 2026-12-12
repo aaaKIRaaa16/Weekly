@@ -1204,10 +1204,21 @@
                     font-size: 9px;
                 }
                 .week-day-label {
-                    grid-template-columns: auto auto;
-                    justify-content: center;
+                    grid-template-columns: minmax(0, 1fr) 12px;
                     column-gap: 2px;
-                    padding: 2px 4px;
+                    padding: 2px 4px 2px 2px;
+                }
+                .week-day-label span {
+                    justify-self: end;
+                    text-align: right;
+                    white-space: nowrap;
+                }
+                .week-day-label strong {
+                    justify-self: start;
+                    text-align: left;
+                }
+                .week-day-label em {
+                    justify-self: center;
                 }
                 .week-time-header {
                     height: 20px;
